@@ -1,0 +1,24 @@
+[
+    {"courseId": "C101", "title": "Introduction to Web Development", "instructor": "John Doe", "duration": "10 hours", "rating": 4.5, "category": "Web Development", "price": "$50", "enrolled": "2500"},
+    {"courseId": "C102", "title": "Advanced JavaScript", "instructor": "Jane Smith", "duration": "15 hours", "rating": 4.7, "category": "Programming", "price": "$70", "enrolled": "1800"},
+    {"courseId": "C103", "title": "Data Science Basics", "instructor": "Mike Johnson", "duration": "20 hours", "rating": 4.6, "category": "Data Science", "price": "$80", "enrolled": "2200"},
+    {"courseId": "C104", "title": "Machine Learning A-Z", "instructor": "Emily Davis", "duration": "25 hours", "rating": 4.8, "category": "Machine Learning", "price": "$100", "enrolled": "3000"},
+    {"courseId": "C105", "title": "UI/UX Design Fundamentals", "instructor": "Chris Lee", "duration": "12 hours", "rating": 4.4, "category": "Design", "price": "$60", "enrolled": "1500"},
+    {"courseId": "C106", "title": "Full-Stack Development", "instructor": "Sara Wilson", "duration": "30 hours", "rating": 4.9, "category": "Web Development", "price": "$120", "enrolled": "3500"},
+    {"courseId": "C107", "title": "Python for Everybody", "instructor": "David Brown", "duration": "18 hours", "rating": 4.5, "category": "Programming", "price": "$75", "enrolled": "2000"},
+    {"courseId": "C108", "title": "Digital Marketing 101", "instructor": "Laura Garcia", "duration": "14 hours", "rating": 4.3, "category": "Marketing", "price": "$55", "enrolled": "1700"},
+    {"courseId": "C109", "title": "Cloud Computing Essentials", "instructor": "James Martinez", "duration": "22 hours", "rating": 4.6, "category": "Cloud Computing", "price": "$90", "enrolled": "2400"},
+    {"courseId": "C110", "title": "Cybersecurity Fundamentals", "instructor": "Linda Rodriguez", "duration": "16 hours", "rating": 4.7, "category": "Cybersecurity", "price": "$85", "enrolled": "2100"},
+    {"courseId": "C111", "title": "Mobile App Development", "instructor": "Kevin Hernandez", "duration": "28 hours", "rating": 4.8, "category": "Mobile Development", "price": "$110", "enrolled": "3200"},
+    {"courseId": "C112", "title": "Big Data Analytics", "instructor": "Jessica Lopez", "duration": "24 hours", "rating": 4.5, "category": "Data Science", "price": "$95", "enrolled": "2600"},
+    {"courseId": "C113", "title": "DevOps for Beginners", "instructor": "Brian Gonzalez", "duration": "20 hours", "rating": 4.4, "category": "DevOps", "price": "$80", "enrolled": "1900"},
+    {"courseId": "C114", "title": "Artificial Intelligence Overview", "instructor": "Megan Wilson", "duration": "26 hours", "rating": 4.7, "category": "AI", "price": "$105", "enrolled": "2800"},
+    {"courseId": "C115", "title": "Project Management Basics", "instructor": "Steven Anderson", "duration": "15 hours", "rating": 4.3, "category": "Management", "price": "$65", "enrolled": "1600"},
+    {"courseId": "C116", "title": "Blockchain Technology", "instructor": "Rachel Thomas", "duration": "18 hours", "rating": 4.6, "category": "Blockchain", "price": "$90", "enrolled": "2300"},
+    {"courseId": "C117", "title": "Graphic Design Masterclass", "instructor": "Daniel Taylor", "duration": "14 hours", "rating": 4.4, "category": "Design", "price": "$70", "enrolled": "1400"},
+    {"courseId": "C118", "title": "SEO Strategies", "instructor": "Olivia Moore", "duration": "12 hours", "rating": 4.5, "category": "Marketing", "price": "$60", "enrolled": "1750"},
+    {"courseId": "C119", "title": "Introduction to Robotics", "instructor": "Matthew Jackson", "duration": "22 hours", "rating": 4.7, "category": "Robotics", "price": "$95", "enrolled": "2550"},
+    {"courseId": "C120", "title": "Video Editing for Beginners", "instructor": "Sophia White", "duration": "16 hours", "rating": 4.3, "category": "Multimedia", "price": "$55", "enrolled": "1300"},
+    {"courseId": "C121", "title": "Cloud Native Applications", "instructor": "Ethan Harris", "duration": "20 hours", "rating": 4.6, "category": "Cloud Computing", "price": "$85", "enrolled": "2250"}
+
+]
